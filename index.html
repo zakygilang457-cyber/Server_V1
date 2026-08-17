@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>GILZZ OTP V1</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <canvas id="matrixCanvas"></canvas>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">GILZZ</span>
+                <span class="logo-sub">OTP V1</span>
+            </div>
+            <div class="version">v3.0</div>
+        </div>
+
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value" id="apiCount">0</div>
+                <div class="stat-label">Total API</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value" id="sentCount">0</div>
+                <div class="stat-label">Terkirim</div>
+            </div>
+            <div class="stat-card success">
+                <div class="stat-value" id="successCount">0</div>
+                <div class="stat-label">Berhasil</div>
+            </div>
+            <div class="stat-card failed">
+                <div class="stat-value" id="failedCount">0</div>
+                <div class="stat-label">Gagal</div>
+            </div>
+        </div>
+
+        <div class="main-card">
+            <div class="card-title">📱 Masukkan Nomor Target</div>
+            <div class="input-group">
+                <input type="tel" id="targetInput" placeholder="08xxxxxxxxx" class="target-input">
+                <button id="startBtn" class="btn btn-primary">🚀 MULAI SPAM</button>
+                <button id="stopBtn" class="btn btn-danger" style="display:none;">⛔ STOP</button>
+            </div>
+        </div>
+
+        <div class="progress-section">
+            <div class="progress-header">
+                <span class="progress-label">Progress</span>
+                <span class="progress-percent" id="progressPercent">0%</span>
+            </div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill" style="width: 0%;"></div>
+            </div>
+            <div class="progress-status" id="statusText">✅ Siap menunggu perintah...</div>
+        </div>
+
+        <div class="log-section">
+            <div class="log-header">
+                <span>📋 Log Aktivitas</span>
+                <button class="btn-clear-log" id="clearLog">Clear</button>
+            </div>
+            <div class="log-body" id="logBody">
+                <div class="log-entry log-info">✅ Sistem siap menunggu perintah...</div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <span>👤 Author: GILZZ</span>
+            <span>📱 TikTok: @gilzz_</span>
+            <span>⚡ Powered by Python + Flask</span>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
